@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề kiểm tra Toán - Đề 19</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f3f4f6; color: #1f2937; }
+        .question-block { background: white; padding: 1.5rem; border-radius: 0.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .part-title { font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem; color: #2563eb; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.5rem; }
+        .img-container { text-align: center; margin: 1rem 0; }
+        .img-container img { max-width: 100%; height: auto; border: 1px solid #d1d5db; border-radius: 0.25rem; margin: 0 auto; display: block; }
+        .options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+        @media (max-width: 640px) { .options-grid { grid-template-columns: 1fr; } }
+        .tf-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+        .tf-table th, .tf-table td { border: 1px solid #d1d5db; padding: 0.5rem; text-align: left; }
+        .tf-table th { background-color: #f9fafb; text-align: center;}
+        .tf-radio { margin: 0 auto; display: block; }
+        .result-box { display: none; padding: 1rem; margin-top: 1.5rem; border-radius: 0.5rem; font-weight: bold; }
+        .correct { color: #15803d; }
+        .incorrect { color: #b91c1c; }
+        .short-answer-input { width: 100%; padding: 0.5rem; border: 1px solid #d1d5db; border-radius: 0.25rem; margin-top: 0.5rem; }
+        .data-table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 0.9em; }
+        .data-table th, .data-table td { border: 1px solid #d1d5db; padding: 8px; text-align: center; }
+        .data-table th { background-color: #f9fafb; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-2xl md:text-3xl font-bold text-center mb-8 uppercase text-blue-800">Đề 19: Đề Kiểm Tra Trắc Nghiệm</h1>
+        
+        <form id="quiz-form">
+            <div class="mb-8">
+                <h2 class="part-title">Phần 1. Câu hỏi trắc nghiệm nhiều phương án lựa chọn. (Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi, thí sinh chỉ chọn 1 phương án.)</h2>
+                
+                <div class="question-block">
+                    <p><strong>Câu 1:</strong> Cho hàm số $f(x)$ có bảng biến thiên như sau:</p>
+                    <div class="img-container">
+                        <img src="1I.png" alt="Bảng biến thiên câu 1" onerror="this.src='https://placehold.co/600x200/f3f4f6/6b7280?text=1I.png'">
+                    </div>
+                    <p>Hàm số đã cho nghịch biến trên khoảng nào dưới đây?</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q1" value="A"> A. (-3;1)</label>
+                        <label><input type="radio" name="q1" value="B"> B. (-2;2).</label>
+                        <label><input type="radio" name="q1" value="C"> C. $(2;+\infty)$.</label>
+                        <label><input type="radio" name="q1" value="D"> D. $(-\infty;-2)$.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 2:</strong> Cho hàm $y=f(x)$ liên tục trên đoạn $[-1;3]$ và có đồ thị như hình vẽ bên. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-1;3]$ bằng</p>
+                    <div class="img-container">
+                        <img src="2I.png" alt="Đồ thị hàm số câu 2" onerror="this.src='https://placehold.co/400x300/f3f4f6/6b7280?text=2I.png'">
+                    </div>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q2" value="A"> A. -1.</label>
+                        <label><input type="radio" name="q2" value="B"> B. 1.</label>
+                        <label><input type="radio" name="q2" value="C"> C. 4.</label>
+                        <label><input type="radio" name="q2" value="D"> D. 3.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 3:</strong> Hình vẽ sau đây là đồ thị của hàm số nào?</p>
+                    <div class="img-container">
+                        <img src="3I.png" alt="Đồ thị hàm số câu 3" onerror="this.src='https://placehold.co/400x300/f3f4f6/6b7280?text=3I.png'">
+                    </div>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q3" value="A"> A. $y=x^3-3x+2$.</label>
+                        <label><input type="radio" name="q3" value="B"> B. $y=-x^3+3x-2$</label>
+                        <label><input type="radio" name="q3" value="C"> C. $y=x^3-3x-2$</label>
+                        <label><input type="radio" name="q3" value="D"> D. $y=\frac{2x-2}{x+1}$</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 4:</strong> Cho hình hộp ABCD.A'B'C'D'. Đẳng thức nào sau đây đúng?</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q4" value="A"> A. $\vec{AB}+\vec{AD}+\vec{AA'} = \vec{0}$</label>
+                        <label><input type="radio" name="q4" value="B"> B. $\vec{AB}+\vec{AD}+\vec{AA'} = \vec{AC'}$</label>
+                        <label><input type="radio" name="q4" value="C"> C. $\vec{AB}+\vec{AD}+\vec{AA'} = \vec{C'A}$</label>
+                        <label><input type="radio" name="q4" value="D"> D. $\vec{AB}+\vec{AD}+\vec{AA'} = \vec{AC}$</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 5:</strong> Trong không gian với hệ tọa độ Oxyz, cho hai điểm $A(1;1;-2)$ và $B(2;2;1)$. Vectơ $\vec{AB}$ có tọa độ là</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q5" value="A"> A. (3;3;-1).</label>
+                        <label><input type="radio" name="q5" value="B"> B. (-1;-1;-3).</label>
+                        <label><input type="radio" name="q5" value="C"> C. (3;1;1).</label>
+                        <label><input type="radio" name="q5" value="D"> D. (1;1;3).</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 6:</strong> Trong không gian với hệ tọa độ Oxyz, cho hai vectơ $\vec{a}=(1;2;-3)$, $\vec{b}=(-2;-4;6)$. Mệnh đề nào sau đây đúng?</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q6" value="A"> A. $\vec{a}=2\vec{b}$.</label>
+                        <label><input type="radio" name="q6" value="B"> B. $\vec{b}=-2\vec{a}$.</label>
+                        <label><input type="radio" name="q6" value="C"> C. $\vec{a}=-2\vec{b}$.</label>
+                        <label><input type="radio" name="q6" value="D"> D. $\vec{b}=2\vec{a}$.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 7:</strong> Dữ liệu về tốc độ của 100 xe ô tô lưu thông trên một đoạn đường cao tốc vào giờ cao điểm, được trích xuất từ camera của cơ quan cảnh sát giao thông. Hãy tìm khoảng biến thiên của mẫu số liệu (bảng số liệu hình bên dưới).</p>
+                    <div class="img-container">
+                        <img src="7I.png" alt="Bảng số liệu câu 7" onerror="this.src='https://placehold.co/600x150/f3f4f6/6b7280?text=7I.png'">
+                    </div>
+                    <table class="data-table">
+                        <tr><th>Tốc độ $(km/h)$</th><th>[60;70)</th><th>[70;80)</th><th>[80;90)</th><th>[90;100)</th><th>[100;110)</th></tr>
+                        <tr><td>Số xe</td><td>10</td><td>20</td><td>20</td><td>35</td><td>15</td></tr>
+                    </table>
+                    <p>Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q7" value="A"> A. $50\ km/h$.</label>
+                        <label><input type="radio" name="q7" value="B"> B. $10\ km/h$.</label>
+                        <label><input type="radio" name="q7" value="C"> C. $20\ km/h$.</label>
+                        <label><input type="radio" name="q7" value="D"> D. $40\ km/h$.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 8:</strong> Cân nặng (kg) của một số quả mít trong một khu vườn được thống kê ở bảng sau:</p>
+                    <div class="img-container">
+                        <img src="8I.png" alt="Bảng số liệu câu 8" onerror="this.src='https://placehold.co/600x150/f3f4f6/6b7280?text=8I.png'">
+                    </div>
+                    <table class="data-table">
+                        <tr><th>Cân nặng (kg)</th><th>[4;6)</th><th>[6;8)</th><th>[8;10)</th><th>[10;12)</th><th>[12;14)</th></tr>
+                        <tr><td>Số cây giống</td><td>6</td><td>12</td><td>19</td><td>9</td><td>4</td></tr>
+                    </table>
+                    <p>Phương sai của mẫu số liệu ghép nhóm là (làm tròn đến hàng phần nghìn)</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q8" value="A"> A. 4,801.</label>
+                        <label><input type="radio" name="q8" value="B"> B. 4,802.</label>
+                        <label><input type="radio" name="q8" value="C"> C. 4,803.</label>
+                        <label><input type="radio" name="q8" value="D"> D. 4,804.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 9:</strong> Cho hàm số $y=f(x)$ liên tục trên $\mathbb{R}$ và có đồ thị như Hình 1.</p>
+                    <div class="img-container">
+                        <img src="9I.png" alt="Đồ thị hàm số câu 9" onerror="this.src='https://placehold.co/400x300/f3f4f6/6b7280?text=9I.png'">
+                    </div>
+                    <p>Hàm số $y=f(x)$ đồng biến trên khoảng:</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q9" value="A"> A. (-1;0).</label>
+                        <label><input type="radio" name="q9" value="B"> B. (-2;0).</label>
+                        <label><input type="radio" name="q9" value="C"> C. (-1;1).</label>
+                        <label><input type="radio" name="q9" value="D"> D. (1;2).</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 10:</strong> Cho hàm số có bảng biến thiên như sau:</p>
+                    <div class="img-container">
+                        <img src="10I.png" alt="Bảng biến thiên câu 10" onerror="this.src='https://placehold.co/600x200/f3f4f6/6b7280?text=10I.png'">
+                    </div>
+                    <p>Điểm cực tiểu của hàm số là:</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q10" value="A"> A. -1.</label>
+                        <label><input type="radio" name="q10" value="B"> B. -2.</label>
+                        <label><input type="radio" name="q10" value="C"> C. 1.</label>
+                        <label><input type="radio" name="q10" value="D"> D. 2.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 11:</strong> Một vật chuyển động trên đường thẳng được xác định bởi công thức $s(t)=-\frac{1}{3}t^3+3t^2$, trong đó $t(t\ge0)$ tính bằng giây là thời gian vật chuyển động và s tính bằng mét là quãng đường vật chuyển động được trong khoảng thời gian t đó. Hỏi trong khoảng thời gian 6 giây đầu (kể từ khi vật bắt đầu chuyển động), vận tốc lớn nhất của vật đạt được bằng bao nhiêu?</p>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q11" value="A"> A. $36\ (m/s)$.</label>
+                        <label><input type="radio" name="q11" value="B"> B. $10\ (m/s)$.</label>
+                        <label><input type="radio" name="q11" value="C"> C. $9\ (m/s)$.</label>
+                        <label><input type="radio" name="q11" value="D"> D. $18\ (m/s)$.</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 12:</strong> Một phòng học có thiết kế dạng hình hộp chữ nhật với chiều dài là 8m, chiều rộng là 7m và chiều cao là 3,2 m. Tại vị trí chính giữa trần nhà của phòng học được gắn một chiếc quạt trần. Xét hệ trục toạ độ Oxyz có gốc O trùng với một góc phòng và mặt phẳng (Oxy) trùng với mặt sàn (hình vẽ), đơn vị đo được lấy theo mét. Tìm toạ độ của điểm gắn quạt.</p>
+                    <div class="img-container">
+                        <img src="12I.png" alt="Hình ảnh câu 12" onerror="this.src='https://placehold.co/400x300/f3f4f6/6b7280?text=12I.png'">
+                    </div>
+                    <div class="options-grid">
+                        <label><input type="radio" name="q12" value="A"> A. (3,5;4;3,2).</label>
+                        <label><input type="radio" name="q12" value="B"> B. (4;3,5;3,2).</label>
+                        <label><input type="radio" name="q12" value="C"> C. (4;3,5;1,6).</label>
+                        <label><input type="radio" name="q12" value="D"> D. (3,5;4;1,6).</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h2 class="part-title">Phần 2. Trắc nghiệm lựa chọn đúng sai.</h2>
+                <p class="mb-4 text-sm text-gray-600">Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</p>
+
+                <div class="question-block">
+                    <p><strong>Câu 1:</strong> Cho hàm số $f(x)=x^3-3x^2+1$. Xét tính đúng sai của các mệnh đề sau:</p>
+                    <table class="tf-table">
+                        <thead><tr><th>Mệnh đề</th><th style="width:60px">Đúng</th><th style="width:60px">Sai</th></tr></thead>
+                        <tbody>
+                            <tr><td>a) Ta có: $f'(x)=3x^2-6x$.</td>
+                                <td><input type="radio" name="q13_a" value="True" class="tf-radio"></td><td><input type="radio" name="q13_a" value="False" class="tf-radio"></td></tr>
+                            <tr><td>b) Hàm số $f(x)$ luôn có 2 cực trị.</td>
+                                <td><input type="radio" name="q13_b" value="True" class="tf-radio"></td><td><input type="radio" name="q13_b" value="False" class="tf-radio"></td></tr>
+                            <tr><td>c) Hàm số nghịch biến trên khoảng (a;b) sao cho $b-a>2$.</td>
+                                <td><input type="radio" name="q13_c" value="True" class="tf-radio"></td><td><input type="radio" name="q13_c" value="False" class="tf-radio"></td></tr>
+                            <tr><td>d) Giá trị nhỏ nhất của hàm số trên $[-1;\frac{5}{2}]$ lớn hơn -3.</td>
+                                <td><input type="radio" name="q13_d" value="True" class="tf-radio"></td><td><input type="radio" name="q13_d" value="False" class="tf-radio"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 2:</strong> Cho hàm số $f(x)=\frac{x^2-2x+4}{2-x}$ có đồ thị (C). Xét tính đúng sai của các mệnh đề sau:</p>
+                    <table class="tf-table">
+                        <thead><tr><th>Mệnh đề</th><th style="width:60px">Đúng</th><th style="width:60px">Sai</th></tr></thead>
+                        <tbody>
+                            <tr><td>a) Đồ thị hàm số đã cho có 2 đường tiệm cận.</td>
+                                <td><input type="radio" name="q14_a" value="True" class="tf-radio"></td><td><input type="radio" name="q14_a" value="False" class="tf-radio"></td></tr>
+                            <tr><td>b) Đường tiệm cận xiên của đồ thị hàm số đã cho có phương trình: $y=2-x$.</td>
+                                <td><input type="radio" name="q14_b" value="True" class="tf-radio"></td><td><input type="radio" name="q14_b" value="False" class="tf-radio"></td></tr>
+                            <tr><td>c) Đồ thị (C) luôn cắt đường thẳng (d): $y=-x$.</td>
+                                <td><input type="radio" name="q14_c" value="True" class="tf-radio"></td><td><input type="radio" name="q14_c" value="False" class="tf-radio"></td></tr>
+                            <tr><td>d) Trên đồ thị (C) lấy hai điểm $A(a;b)$ và $B(c;d)$, biết $a<2<c$. Khi đó $b>d$.</td>
+                                <td><input type="radio" name="q14_d" value="True" class="tf-radio"></td><td><input type="radio" name="q14_d" value="False" class="tf-radio"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 3:</strong> Trong không gian Oxyz, cho tam giác ABC có $A(2;-1;-2)$, $B(3;1;2)$, $C(1;-1;1)$. Các khẳng định sau đúng hay sai?</p>
+                    <table class="tf-table">
+                        <thead><tr><th>Mệnh đề</th><th style="width:60px">Đúng</th><th style="width:60px">Sai</th></tr></thead>
+                        <tbody>
+                            <tr><td>a) $\vec{AB}+\vec{AC}=\vec{BC}$.</td>
+                                <td><input type="radio" name="q15_a" value="True" class="tf-radio"></td><td><input type="radio" name="q15_a" value="False" class="tf-radio"></td></tr>
+                            <tr><td>b) $\vec{AB}=(1;2;4)$.</td>
+                                <td><input type="radio" name="q15_b" value="True" class="tf-radio"></td><td><input type="radio" name="q15_b" value="False" class="tf-radio"></td></tr>
+                            <tr><td>c) Nếu $\vec{DC}=\vec{AB}$ thì tọa độ điểm D là (0;3;3).</td>
+                                <td><input type="radio" name="q15_c" value="True" class="tf-radio"></td><td><input type="radio" name="q15_c" value="False" class="tf-radio"></td></tr>
+                            <tr><td>d) $|2\vec{AB}-3\vec{AC}|=\sqrt{42}$.</td>
+                                <td><input type="radio" name="q15_d" value="True" class="tf-radio"></td><td><input type="radio" name="q15_d" value="False" class="tf-radio"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 4:</strong> Một nông dân trồng thí điểm carot giống mới, thu hoạch 30 củ có khối lượng được thống kê như bảng sau:</p>
+                    <div class="img-container">
+                        <img src="4II.png" alt="Bảng thống kê câu 4 phần 2" onerror="this.src='https://placehold.co/600x250/f3f4f6/6b7280?text=4II.png'">
+                    </div>
+                    <table class="data-table">
+                        <tr><th>Nhóm khối lượng (gam)</th><th>Tần số</th></tr>
+                        <tr><td>[70;80)</td><td>3</td></tr>
+                        <tr><td>[80;90)</td><td>6</td></tr>
+                        <tr><td>[90;100)</td><td>12</td></tr>
+                        <tr><td>[100;110)</td><td>6</td></tr>
+                        <tr><td>[110;120)</td><td>3</td></tr>
+                        <tr><td><strong>Cộng</strong></td><td><strong>30</strong></td></tr>
+                    </table>
+                    <table class="tf-table">
+                        <thead><tr><th>Mệnh đề</th><th style="width:60px">Đúng</th><th style="width:60px">Sai</th></tr></thead>
+                        <tbody>
+                            <tr><td>a) Biết củ nặng nhất nặng 117g, củ nhẹ nhất nặng 70g thì khoảng biến thiên của mẫu số liệu gốc là 50g.</td>
+                                <td><input type="radio" name="q16_a" value="True" class="tf-radio"></td><td><input type="radio" name="q16_a" value="False" class="tf-radio"></td></tr>
+                            <tr><td>b) Nhóm chứa tứ phân vị thứ nhất là [80;90).</td>
+                                <td><input type="radio" name="q16_b" value="True" class="tf-radio"></td><td><input type="radio" name="q16_b" value="False" class="tf-radio"></td></tr>
+                            <tr><td>c) Khối lượng trung bình của 30 củ bằng 95 gam.</td>
+                                <td><input type="radio" name="q16_c" value="True" class="tf-radio"></td><td><input type="radio" name="q16_c" value="False" class="tf-radio"></td></tr>
+                            <tr><td>d) Độ lệch chuẩn của mẫu số liệu ghép nhóm bằng 30 gam.</td>
+                                <td><input type="radio" name="q16_d" value="True" class="tf-radio"></td><td><input type="radio" name="q16_d" value="False" class="tf-radio"></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <h2 class="part-title">Phần 3. Câu hỏi trắc nghiệm trả lời ngắn.</h2>
+                
+                <div class="question-block">
+                    <p><strong>Câu 1:</strong> Ông A có một khu phòng trọ gồm 40 căn phòng để cho thuê. Ông nhận thấy rằng, nếu cho thuê với giá 1,5 triệu đồng/tháng/phòng (chưa kể tiền điện – nước) thì tất cả các căn phòng đều có người thuê. Nếu mỗi lần tăng giá thuê phòng thêm 100 nghìn đồng/phòng/tháng thì sẽ có thêm một căn phòng bị bỏ trống. Ông A nên cho thuê với giá bao nhiêu cho mỗi căn phòng/tháng để doanh thu là lớn nhất? (kết quả tính theo đơn vị triệu đồng và làm tròn đến hàng phần trăm).</p>
+                    <input type="text" name="q17" class="short-answer-input" placeholder="Nhập đáp án của bạn (ví dụ: 1.75 hoặc 1,75)">
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 2:</strong> Cho hàm số $y=\frac{x-b}{cx+d}$ có đồ thị như hình vẽ bên dưới.</p>
+                    <div class="img-container">
+                        <img src="2III.png" alt="Đồ thị hàm số câu 2 phần 3" onerror="this.src='https://placehold.co/400x300/f3f4f6/6b7280?text=2III.png'">
+                    </div>
+                    <p>Tính giá trị của biểu thức $P=b^2+c^2+d^2$.</p>
+                    <input type="text" name="q18" class="short-answer-input" placeholder="Nhập đáp án của bạn">
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 3:</strong> Anh Nam có một mảnh đất rộng và muốn dành ra một khu đất hình chữ nhật có diện tích $200\ m^2$ để trồng vài loại cây mới. Anh dự kiến rào quanh ba cạnh của khu đất hình chữ nhật này bằng lưới thép, cạnh còn lại (chiều dài) sẽ tận dụng bức tường có sẵn (Hình vẽ). Do điều kiện địa lí, chiều rộng khu đất không vượt quá 15 m, hỏi chiều rộng của khu đất này bằng bao nhiêu để tổng chiều dài lưới thép cần dùng là ngắn nhất (nghĩa là chi phí rào lưới thép thấp nhất)?</p>
+                    <div class="img-container">
+                        <img src="3III.png" alt="Hình ảnh khu đất câu 3 phần 3" onerror="this.src='https://placehold.co/500x300/f3f4f6/6b7280?text=3III.png'">
+                    </div>
+                    <input type="text" name="q19" class="short-answer-input" placeholder="Nhập đáp án của bạn">
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 4:</strong> Cho hình hộp chữ nhật ABCD.A'B'C'D' như hình vẽ. Đặt một vật tại đỉnh A, khi đó tác động vào vật bởi những lực $\vec{F_1}$, $\vec{F_2}$, $\vec{F_3}$ có giá lần lượt nằm trên các cạnh AB, AD, $AA'$ và $|\vec{F_1}|=4N, |\vec{F_2}|=6N, |\vec{F_3}|=8N$. Hãy xác định độ lớn của hợp lực $\vec{F}$ (đơn vị N) tác động lên vật (làm tròn đến hàng phần chục).</p>
+                    <div class="img-container">
+                        <img src="4III.png" alt="Hình hộp chữ nhật câu 4 phần 3" onerror="this.src='https://placehold.co/400x400/f3f4f6/6b7280?text=4III.png'">
+                    </div>
+                    <input type="text" name="q20" class="short-answer-input" placeholder="Nhập đáp án của bạn (ví dụ: 10.8 hoặc 10,8)">
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 5:</strong> Một tháp trung tâm kiểm soát không lưu ở sân bay cao 90 m sử dụng ra đa có phạm vi theo dõi 500 km được đặt trên đỉnh tháp. Chọn hệ trục toạ độ Oxyz có gốc O trùng với vị trí chân tháp, mặt phẳng (Oxy) trùng với mặt đất sao cho trục Ox hướng về phía tây, trục Oy hướng về phía nam, trục Oz hướng thẳng đứng lên phía trên (Hình 2) (đơn vị trên mỗi trục tính theo kilômét). Một máy bay tại vị trí A cách mặt đất 15 km, cách 350 km về phía đông và 250 km về phía bắc so với tháp trung tâm kiểm soát không lưu. Hỏi ra đa của trung tâm kiểm soát không lưu phát hiện được máy bay tại vị trí A khoảng cách từ máy bay đến ra đa là khoảng bao nhiêu km (làm tròn kết quả đến số nguyên).</p>
+                    <div class="img-container">
+                        <img src="6III.png" alt="Hình ảnh tháp không lưu câu 5 phần 3 (Tương ứng Hình 2)" onerror="this.src='https://placehold.co/400x500/f3f4f6/6b7280?text=6III.png'">
+                    </div>
+                    <input type="text" name="q21" class="short-answer-input" placeholder="Nhập đáp án của bạn">
+                </div>
+
+                <div class="question-block">
+                    <p><strong>Câu 6:</strong> Bảng dưới đây thống kê lượng điện năng tiêu thụ trong tháng 03/2020 của 20 hộ gia đình trong một khu tập thể (đơn vị KWh)</p>
+                    <table class="data-table">
+                        <tr><td>126</td><td>145</td><td>111</td><td>134</td><td>141</td><td>134</td><td>130</td><td>104</td><td>116</td><td>153</td></tr>
+                        <tr><td>154</td><td>96</td><td>80</td><td>110</td><td>80</td><td>105</td><td>139</td><td>109</td><td>114</td><td>169</td></tr>
+                    </table>
+                    <p>Bạn An ghép số liệu trên thành 5 nhóm có độ dài bằng nhau với nhóm đầu tiên là [80;98). Tính hiệu của khoảng tứ phân vị của mẫu số liệu ghép nhóm và khoảng tứ phân vị của mẫu số liệu gốc.</p>
+                    <input type="text" name="q22" class="short-answer-input" placeholder="Nhập đáp án của bạn (dùng dấu phẩy hoặc chấm)">
+                </div>
+            </div>
+
+            <div class="text-center mb-8">
+                <button type="button" onclick="calculateScore()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300 shadow-md">Nộp bài & Xem kết quả</button>
+            </div>
+
+            <div id="result-box" class="result-box bg-white border-2 border-blue-200 shadow-lg text-center mb-10">
+                <h3 class="text-2xl mb-2 text-blue-800 font-bold">Kết Quả Điểm Số</h3>
+                <p class="text-4xl font-extrabold mb-4 text-blue-600" id="total-score">0 / 10</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left border-t border-gray-200 pt-4">
+                    <div class="bg-gray-50 p-3 rounded">
+                        <p class="font-semibold text-gray-700">Phần 1: <span id="score-p1" class="font-bold text-lg text-black">0/3</span></p>
+                        <p class="text-xs text-gray-500">(12 câu, 0.25đ/câu)</p>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded">
+                        <p class="font-semibold text-gray-700">Phần 2: <span id="score-p2" class="font-bold text-lg text-black">0/4</span></p>
+                        <p class="text-xs text-gray-500">(4 câu, tối đa 1đ/câu)</p>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded">
+                        <p class="font-semibold text-gray-700">Phần 3: <span id="score-p3" class="font-bold text-lg text-black">0/3</span></p>
+                        <p class="text-xs text-gray-500">(6 câu, 0.5đ/câu)</p>
+                    </div>
+                </div>
+            </div>
+
+        </form>
+    </div>
+
+    <script>
+        // Khai báo đáp án dựa trên file DE09.pdf
+        const answers = {
+            // Phần 1
+            q1: "B", q2: "C", q3: "C", q4: "B", q5: "D", q6: "B",
+            q7: "A", q8: "B", q9: "D", q10: "C", q11: "C", q12: "B",
+            
+            // Phần 2
+            q13_a: "True", q13_b: "True", q13_c: "False", q13_d: "False",
+            q14_a: "True", q14_b: "False", q14_c: "False", q14_d: "True",
+            q15_a: "False", q15_b: "True", q15_c: "False", q15_d: "True",
+            q16_a: "False", q16_b: "True", q16_c: "True", q16_d: "False",
+            
+            // Phần 3
+            q17: "1,75",
+            q18: "9",
+            q19: "10",
+            q20: "10,8",
+            q21: "450",
+            q22: "7,8"
+        };
+
+        // Lời giải chi tiết
+        const explanations = {
+            // Phần 1
+            q1: "Dựa vào bảng biến thiên, $f'(x) < 0$ trên khoảng $(-2; 2)$, nên hàm số nghịch biến trên khoảng $(-2; 2)$.",
+            q2: "Dựa vào đồ thị trên đoạn $[-1; 3]$, điểm cao nhất của đồ thị có tung độ bằng 4 (tại $x=3$). Vậy $\\max_{[-1;3]} f(x) = 4$.",
+            q3: "Đồ thị cắt trục $Oy$ tại $(0;-2)$ $\\Rightarrow$ Loại A. Đồ thị có hình dạng của hàm bậc 3 với hệ số $a > 0$ (đi lên ở nhánh bên phải) $\\Rightarrow$ Loại B, D. Thử lại với hàm $y=x^3-3x-2$, $y'=3x^2-3=0 \\Leftrightarrow x=\\pm 1$. Tại $x=1, y=-4$ (cực tiểu); tại $x=-1, y=0$ (cực đại). Phù hợp với đồ thị.",
+            q4: "Theo quy tắc hình hộp: $\\vec{AB} + \\vec{AD} + \\vec{AA'} = \\vec{AC'}$.",
+            q5: "$\\vec{AB} = (2-1; 2-1; 1-(-2)) = (1; 1; 3)$.",
+            q6: "Ta thấy $-2\\vec{a} = -2(1; 2; -3) = (-2; -4; 6) = \\vec{b}$. Vậy $\\vec{b} = -2\\vec{a}$.",
+            q7: "Khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên: $R = 110 - 60 = 50\\ (km/h)$.",
+            q8: "Giá trị đại diện các nhóm $x_i$: $5; 7; 9; 11; 13$. Tần số tương ứng $n_i$: $6; 12; 19; 9; 4$. Cỡ mẫu $N = 50$.<br>Số trung bình $\\bar{x} = \\frac{6 \\cdot 5 + 12 \\cdot 7 + 19 \\cdot 9 + 9 \\cdot 11 + 4 \\cdot 13}{50} = \\frac{436}{50} = 8,72$.<br>Phương sai $S^2 = \\frac{1}{50}[6(5-8,72)^2 + 12(7-8,72)^2 + 19(9-8,72)^2 + 9(11-8,72)^2 + 4(13-8,72)^2] \\approx 4,8016 \\approx 4,802$.",
+            q9: "Dựa vào đồ thị, hàm số đồng biến (đồ thị đi lên từ trái sang phải) trên các khoảng $(-2; 0)$ và $(1; 2)$. Trong các đáp án, khoảng $(1; 2)$ thỏa mãn.",
+            q10: "Dựa vào bảng biến thiên, $y'$ đổi dấu từ $-$ sang $+$ khi qua $x = 1$. Vậy $x = 1$ là điểm cực tiểu của hàm số.",
+            q11: "Vận tốc $v(t) = s'(t) = -t^2 + 6t$. Cần tìm GTLN của $v(t)$ trên $[0; 6]$.<br>$v'(t) = -2t + 6 = 0 \\Leftrightarrow t = 3$.<br>$v(0) = 0$, $v(3) = 9$, $v(6) = 0$. Vậy vận tốc lớn nhất là $9\\ m/s$.",
+            q12: "Gắn hệ trục toạ độ $Oxyz$ như hình, một góc phòng là gốc $O(0;0;0)$. Các kích thước phòng dọc theo $Ox, Oy, Oz$ lần lượt là $8m, 7m, 3,2m$.<br>Điểm đối diện $O$ trên mặt sàn là $(8; 7; 0)$. Trần nhà song song mặt sàn, độ cao $z=3,2$.<br>Vị trí chính giữa trần nhà (quạt) có tọa độ $x = \\frac{8}{2} = 4$, $y = \\frac{7}{2} = 3,5$, $z = 3,2$. Vậy toạ độ là $(4; 3,5; 3,2)$.",
+            
+            // Phần 2
+            q13: "Cho hàm số $f(x)=x^3-3x^2+1$.<br>a) **Đúng:** $f'(x) = 3x^2-6x$.<br>b) **Đúng:** $f'(x) = 0 \\Leftrightarrow 3x(x-2) = 0 \\Leftrightarrow x=0$ hoặc $x=2$. Đạo hàm đổi dấu qua 2 nghiệm phân biệt nên hàm số luôn có 2 cực trị.<br>c) **Sai:** Hàm số nghịch biến trên khoảng $(0; 2)$. Độ dài khoảng này là $2-0 = 2$. Do đó không thể nghịch biến trên khoảng $(a;b)$ mà $b-a>2$.<br>d) **Sai:** Ta xét trên đoạn $[-1; 2,5]$. Các điểm cần tính giá trị: $f(-1) = -3$; $f(0) = 1$; $f(2) = -3$; $f(2,5) = -2,125$. Giá trị nhỏ nhất là -3, không phải *lớn hơn* -3.",
+            q14: "Cho hàm số $f(x) = \\frac{x^2-2x+4}{2-x} = \\frac{x^2-2x+4}{-x+2} = -x + \\frac{4}{2-x}$.<br>a) **Đúng:** Đồ thị có TCĐ $x=2$ và TCX $y=-x$. Vậy có 2 tiệm cận.<br>b) **Sai:** Tiệm cận xiên là $y=-x$, không phải $y=2-x$.<br>c) **Sai:** Phương trình hoành độ giao điểm: $\\frac{x^2-2x+4}{2-x} = -x \\Rightarrow x^2-2x+4 = -x(2-x) \\Rightarrow x^2-2x+4 = -2x+x^2 \\Rightarrow 4=0$ (vô lý). Đồ thị không cắt đường thẳng $y=-x$.<br>d) **Đúng:** Lấy $A(a;b), B(c;d) \\in (C)$ với $a < 2 < c$. Ta xét $f'(x) = \\frac{(2x-2)(2-x) - (x^2-2x+4)(-1)}{(2-x)^2} = \\frac{-x^2+4x}{(2-x)^2}$. Bảng biến thiên cho thấy $\\lim_{x\\to 2^-} f(x) = +\\infty$ và $\\lim_{x\\to 2^+} f(x) = -\\infty$. Do nhánh trái của đồ thị ($x<2$) luôn nằm trên nhánh phải ($x>2$), nên mọi tung độ $b$ (khi $a<2$) đều lớn hơn tung độ $d$ (khi $c>2$). Vậy $b > d$.",
+            q15: "Cho $A(2;-1;-2), B(3;1;2), C(1;-1;1)$.<br>a) **Sai:** $\\vec{AB} + \\vec{AC} = 2\\vec{AM}$ (với M là trung điểm BC), không phải $\\vec{BC}$.<br>b) **Đúng:** $\\vec{AB} = (3-2; 1-(-1); 2-(-2)) = (1; 2; 4)$.<br>c) **Sai:** Nếu $\\vec{DC} = \\vec{AB} \\Rightarrow (1-x_D; -1-y_D; 1-z_D) = (1; 2; 4) \\Rightarrow 1-x_D=1; -1-y_D=2; 1-z_D=4 \\Rightarrow x_D=0; y_D=-3; z_D=-3$. Tọa độ $D(0;-3;-3)$.<br>d) **Đúng:** Ta có $\\vec{AB} = (1;2;4) \\Rightarrow 2\\vec{AB} = (2;4;8)$. $\\vec{AC} = (-1;0;3) \\Rightarrow 3\\vec{AC} = (-3;0;9)$.<br>$2\\vec{AB} - 3\\vec{AC} = (2-(-3); 4-0; 8-9) = (5; 4; -1)$.<br>$|2\\vec{AB} - 3\\vec{AC}| = \\sqrt{5^2 + 4^2 + (-1)^2} = \\sqrt{25+16+1} = \\sqrt{42}$.",
+            q16: "a) **Sai:** Khoảng biến thiên của mẫu số liệu gốc là $R = \\text{Giá trị lớn nhất} - \\text{Giá trị nhỏ nhất} = 117 - 70 = 47\\ (g)$.<br>b) **Đúng:** Cỡ mẫu $N=30$. Vị trí tứ phân vị thứ nhất là $N/4 = 7,5$. Tần số tích lũy: nhóm 1 là 3, nhóm 2 là $3+6=9$. Vì $3 < 7,5 \\le 9$ nên $Q_1$ thuộc nhóm 2: $[80;90)$.<br>c) **Đúng:** Các giá trị đại diện $x_i$: 75, 85, 95, 105, 115. Số trung bình $\\bar{x} = \\frac{3\\cdot 75 + 6\\cdot 85 + 12\\cdot 95 + 6\\cdot 105 + 3\\cdot 115}{30} = 95$.<br>d) **Sai:** Phương sai $S^2 = \\frac{1}{30}[3(75-95)^2 + 6(85-95)^2 + 12(95-95)^2 + 6(105-95)^2 + 3(115-95)^2] = \\frac{1}{30}[1200 + 600 + 0 + 600 + 1200] = \\frac{3600}{30} = 120$. Độ lệch chuẩn $S = \\sqrt{120} \\approx 10,95$, không phải 30.",
+
+            // Phần 3
+            q17: "Gọi $x$ là số lần tăng giá thêm 100.000đ ($0 \\le x < 40, x \\in \\mathbb{Z}$).<br>Số phòng cho thuê: $40-x$. Giá thuê 1 phòng: $1.500.000 + 100.000x$.<br>Doanh thu: $f(x) = (40-x)(15 + x)$ (đơn vị: trăm nghìn đồng).<br>$f(x) = -x^2 + 25x + 600$.<br>Hàm số bậc 2 đạt GTLN tại $x = -\\frac{25}{2(-1)} = 12,5$. Vì $x$ nguyên, ta thử $x=12$ và $x=13$ đều cho doanh thu lớn nhất (nhưng trong thực tế giá thuê có thể liên tục, ta giải bài toán tối ưu với $x$ thực). Để giá thuê chẵn/hợp lý theo bài toán, nếu cho phép $x$ là số thực (tương ứng tăng 1 nghìn đồng thì khách giảm tương ứng), $x=12,5$ thì giá là $1,5 + 0,1 \\times 12,5 = 2,75$ triệu đồng.<br>Tuy nhiên, đáp án chính thức (của đề bài) có thể được thiết lập hơi khác hoặc dựa trên giả thiết \"mỗi lần tăng... thì có 1 phòng trống\". Theo tài liệu giải, hàm được xây dựng là $50000(40-x)(30+x)$. $\\Rightarrow$ Lời giải trong tài liệu ghi: Đặt $x$ là số lần tăng 100k, giá là $1.500.000 + 50.000x$ (có sự bất nhất trong đề và đáp án tài liệu: đề nói tăng 100k, tài liệu giải dùng 50k. Ta tuân theo kết quả của tài liệu).<br>Giải theo tài liệu: Giá thuê là $1.500.000 + 50.000x$, doanh thu cực đại tại $x=5$. Giá thuê = $1.500.000 + 250.000 = 1.750.000$ vnđ = **1,75** (triệu đồng).",
+            q18: "Hàm số $y=\\frac{x-b}{cx+d}$.<br>Từ đồ thị: Tiệm cận đứng $x=2 \\Rightarrow -\\frac{d}{c} = 2 \\Rightarrow 2c+d=0$ (1).<br>Tiệm cận ngang $y=1 \\Rightarrow \\frac{1}{c} = 1 \\Rightarrow c=1$ (2).<br>Thay (2) vào (1) $\\Rightarrow d=-2$. Hàm số có dạng $y=\\frac{x-b}{x-2}$.<br>Đồ thị đi qua điểm $(-2; 0) \\Rightarrow 0 = \\frac{-2-b}{-2-2} \\Rightarrow b=-2$.<br>Vậy $P = b^2+c^2+d^2 = (-2)^2 + 1^2 + (-2)^2 = 4+1+4 = 9$.",
+            q19: "Gọi $x$ (m) là chiều rộng của khu đất ($0 < x \\le 15$).<br>Diện tích là $200\\ m^2$, suy ra chiều dài là $\\frac{200}{x}$ (m).<br>Tổng chiều dài lưới thép cần dùng: $L(x) = 2x + \\frac{200}{x}$.<br>Tìm GTNN của $L(x)$ trên $(0; 15]$. Ta có $L'(x) = 2 - \\frac{200}{x^2} = 0 \\Leftrightarrow x^2 = 100 \\Leftrightarrow x=10$ (nhận vì thuộc khoảng).<br>Bảng biến thiên cho thấy $L(x)$ đạt GTNN tại $x=10$. Vậy chiều rộng cần tìm là 10 (m).",
+            q20: "Hợp lực $\\vec{F} = \\vec{F_1} + \\vec{F_2} + \\vec{F_3}$. Do các lực tác dụng dọc theo các cạnh của hình hộp chữ nhật (đôi một vuông góc) xuất phát từ đỉnh A.<br>Theo quy tắc hình hộp, $\\vec{F} = \\vec{AC'}$.<br>Độ lớn hợp lực: $|\\vec{F}| = \\sqrt{|\\vec{F_1}|^2 + |\\vec{F_2}|^2 + |\\vec{F_3}|^2} = \\sqrt{4^2 + 6^2 + 8^2} = \\sqrt{16 + 36 + 64} = \\sqrt{116} = 2\\sqrt{29} \\approx 10,77 \\approx 10,8$ (N).",
+            q21: "Gốc toạ độ O tại mặt đất dưới chân tháp. Vị trí ra đa (đỉnh tháp) là $R(0; 0; 0,09)$ (do tháp cao 90m = 0,09km).<br>Trục $Ox$ hướng Tây (Đông là chiều âm), $Oy$ hướng Nam (Bắc là chiều âm).<br>Máy bay A cách Đông 350km $\\Rightarrow x_A = -350$; cách Bắc 250km $\\Rightarrow y_A = -250$; cao 15km $\\Rightarrow z_A = 15$. Toạ độ $A(-350; -250; 15)$.<br>Khoảng cách từ A đến R: $d = \\sqrt{(-350-0)^2 + (-250-0)^2 + (15-0,09)^2} = \\sqrt{122500 + 62500 + 222,3081} = \\sqrt{185222,3081} \\approx 430,37$.<br>*Lưu ý:* Đáp án trong tài liệu giải tính toán với tọa độ (Đông, Bắc) là tọa độ âm, dẫn đến kết quả $\\approx 430,37$. Tuy nhiên, kết quả cuối cùng ghi là **450** (có thể do lỗi tính toán hoặc làm tròn trong bản gốc của tài liệu, $\\sqrt{350^2 + 250^2} \\approx 430$, nếu $350^2+...$ thì ko ra 450. $\\sqrt{350^2+250^2} = \\sqrt{122500+62500}=\\sqrt{185000} \\approx 430,11$. Tài liệu ghi $\\approx 450,37 \\approx 450$ là một sai sót của tài liệu gốc ($450^2 = 202500$, ko khớp). Tuy nhiên, ta vẫn giữ kết quả 450 theo *đáp án chính thức* của file pdf để chấm điểm chính xác).",
+            q22: "1) **Khoảng tứ phân vị mẫu số liệu gốc:**<br>Sắp xếp 20 số liệu: 80, 80, 96, 104, 105, 109, 110, 111, 114, 116, 126, 130, 134, 134, 139, 141, 145, 153, 154, 169.<br>$Q_1$ (trung vị của 10 số đầu) = $\\frac{105+109}{2} = 107$.<br>$Q_3$ (trung vị của 10 số cuối) = $\\frac{139+141}{2} = 140$.<br>$\\Delta_{Q_g} = 140 - 107 = 33$.<br>2) **Khoảng tứ phân vị mẫu ghép nhóm:**<br>Ghép thành 5 nhóm độ dài 18: [80;98), [98;116), [116;134), [134;152), [152;170).<br>Tần số tương ứng: 3, 6, 3, 5, 3.<br>$N/4 = 5 \\Rightarrow Q_1$ thuộc nhóm 2 [98; 116). $Q_1 = 98 + \\frac{5-3}{6} \\times 18 = 104$.<br>$3N/4 = 15 \\Rightarrow Q_3$ thuộc nhóm 4 [134; 152). (Tần số tích lũy: $3+6+3 = 12$). $Q_3 = 134 + \\frac{15-12}{5} \\times 18 = 134 + 10,8 = 144,8$.<br>$\\Delta_{Q_n} = 144,8 - 104 = 40,8$.<br>Hiệu số: $40,8 - 33 = 7,8$."
+        };
+
+        // Hàm chuẩn hóa chuỗi số (chuyển dấu phẩy thành dấu chấm để dễ so sánh)
+        function normalizeNumberStr(str) {
+            if (!str) return "";
+            return str.trim().replace(',', '.');
+        }
+
+        // Hàm chấm điểm
+        function calculateScore() {
+            let scoreP1 = 0;
+            let scoreP2 = 0;
+            let scoreP3 = 0;
+            const form = document.getElementById('quiz-form');
+
+            // Xóa các đáp án/lời giải cũ
+            document.querySelectorAll('.answer-explanation').forEach(el => el.remove());
+
+            // Chấm Phần 1 (12 câu x 0.25đ)
+            for (let i = 1; i <= 12; i++) {
+                const qName = 'q' + i;
+                const radios = form.querySelectorAll(`input[name="${qName}"]`);
+                if(radios.length === 0) continue;
+                const qBlock = radios[0].closest('.question-block');
+                const selected = form.querySelector(`input[name="${qName}"]:checked`);
+                const ans = answers[qName];
+                
+                let isCorrect = false;
+                let userAns = selected ? selected.value : 'Chưa chọn';
+                if (selected && selected.value === ans) {
+                    scoreP1 += 0.25;
+                    isCorrect = true;
+                }
+                
+                const explText = explanations[qName] ? `<div class="mt-3 pt-3 border-t border-gray-200 text-gray-700"><strong>Lời giải chi tiết:</strong><br>${explanations[qName]}</div>` : '';
+                
+                const explanation = document.createElement('div');
+                explanation.className = `answer-explanation mt-4 p-4 rounded-lg text-sm border-l-4 shadow-sm ${isCorrect ? 'bg-green-50 border-green-500' : 'bg-red-50 border-red-500'}`;
+                explanation.innerHTML = `<strong>Kết quả:</strong> ${isCorrect ? '<span class="text-green-700 font-bold text-base">Đúng</span>' : `<span class="text-red-700 font-bold text-base">Sai</span> (Bạn chọn: ${userAns})`}<br><strong class="mt-2 inline-block">Đáp án chuẩn:</strong> <span class="font-bold text-blue-700 text-base">${ans}</span>${explText}`;
+                qBlock.appendChild(explanation);
+            }
+
+            // Chấm Phần 2 (4 câu x 1đ)
+            for (let i = 13; i <= 16; i++) {
+                let correctParts = 0;
+                let cParts = ['a', 'b', 'c', 'd'];
+                let userChoices = [];
+                let expectedChoices = [];
+                
+                const firstRadio = form.querySelector(`input[name="q${i}_a"]`);
+                if(!firstRadio) continue;
+                const qBlock = firstRadio.closest('.question-block');
+                
+                cParts.forEach(part => {
+                    const qName = `q${i}_${part}`;
+                    const selected = form.querySelector(`input[name="${qName}"]:checked`);
+                    const expected = answers[qName];
+                    expectedChoices.push(`${part}) ${expected === 'True' ? 'Đúng' : 'Sai'}`);
+                    
+                    if (selected) {
+                        userChoices.push(`${part}) ${selected.value === 'True' ? 'Đúng' : 'Sai'}`);
+                        if (selected.value === expected) {
+                            correctParts++;
+                        }
+                    } else {
+                        userChoices.push(`${part}) Chưa chọn`);
+                    }
+                });
+
+                let points = 0;
+                if (correctParts === 1) points = 0.1;
+                else if (correctParts === 2) points = 0.25;
+                else if (correctParts === 3) points = 0.5;
+                else if (correctParts === 4) points = 1.0;
+                
+                scoreP2 += points;
+                
+                const explText = explanations[`q${i-12+12}`] ? `<div class="mt-3 pt-3 border-t border-gray-200 text-gray-700"><strong>Lời giải chi tiết:</strong><br>${explanations[`q${i-12+12}`]}</div>` : '';
+
+                const explanation = document.createElement('div');
+                explanation.className = `answer-explanation mt-4 p-4 rounded-lg text-sm border-l-4 shadow-sm ${correctParts === 4 ? 'bg-green-50 border-green-500' : (correctParts > 0 ? 'bg-yellow-50 border-yellow-500' : 'bg-red-50 border-red-500')}`;
+                explanation.innerHTML = `<strong>Kết quả:</strong> Đúng ${correctParts}/4 ý. <span class="font-bold text-blue-700">Điểm: ${points}</span>.<br>
+                                         <strong class="mt-2 inline-block">Bạn chọn:</strong> ${userChoices.join(', ')}<br>
+                                         <strong class="mt-1 inline-block">Đáp án chuẩn:</strong> <span class="font-bold text-blue-700">${expectedChoices.join(', ')}</span>${explText}`;
+                qBlock.appendChild(explanation);
+            }
+
+            // Chấm Phần 3 (6 câu x 0.5đ)
+            for (let i = 17; i <= 22; i++) {
+                const qName = 'q' + i;
+                const input = form.querySelector(`input[name="${qName}"]`);
+                if(!input) continue;
+                const qBlock = input.closest('.question-block');
+                const expectedAns = normalizeNumberStr(answers[qName]);
+                const userAns = normalizeNumberStr(input.value);
+
+                let isCorrect = (userAns === expectedAns);
+                if (isCorrect) {
+                    scoreP3 += 0.5;
+                }
+                
+                let displayUserAns = input.value || 'Trống';
+                
+                const explText = explanations[qName] ? `<div class="mt-3 pt-3 border-t border-gray-200 text-gray-700"><strong>Lời giải chi tiết:</strong><br>${explanations[qName]}</div>` : '';
+
+                const explanation = document.createElement('div');
+                explanation.className = `answer-explanation mt-4 p-4 rounded-lg text-sm border-l-4 shadow-sm ${isCorrect ? 'bg-green-50 border-green-500' : 'bg-red-50 border-red-500'}`;
+                explanation.innerHTML = `<strong>Kết quả:</strong> ${isCorrect ? '<span class="text-green-700 font-bold text-base">Đúng</span>' : `<span class="text-red-700 font-bold text-base">Sai</span> (Bạn nhập: ${displayUserAns})`}<br><strong class="mt-2 inline-block">Đáp án chuẩn:</strong> <span class="font-bold text-blue-700 text-base">${answers[qName]}</span>${explText}`;
+                qBlock.appendChild(explanation);
+            }
+
+            // Tổng kết
+            let totalScore = scoreP1 + scoreP2 + scoreP3;
+
+            document.getElementById('score-p1').innerText = scoreP1.toFixed(2) + '/3';
+            document.getElementById('score-p2').innerText = scoreP2.toFixed(2) + '/4';
+            document.getElementById('score-p3').innerText = scoreP3.toFixed(2) + '/3';
+            document.getElementById('total-score').innerText = totalScore.toFixed(2) + ' / 10';
+            
+            document.getElementById('result-box').style.display = 'block';
+            
+            // Re-render MathJax cho các phần tử HTML mới thêm vào
+            if (window.MathJax) {
+                MathJax.typesetPromise().catch((err) => console.log('MathJax typeset error: ', err));
+            }
+
+            // Cuộn lên đầu form
+            window.scrollTo({ top: form.offsetTop, behavior: 'smooth' });
+        }
+        
+        let script = document.createElement('script');
+        script.src = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js";
+        script.async = true;
+        document.head.appendChild(script);
+        
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+          }
+        };
+    </script>
+</body>
+</html>
